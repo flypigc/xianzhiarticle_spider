@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Packaging
+build/
+dist/
+*.egg-info/
+
+# Local config and secrets
+.env
+.env.*
+*.local
+
+# Runtime output
+xianzhi_md/
+*_md/
+.session_cookies.json
+.markdown_url_index.json
+.crawl_articles_state.json
+.repair_filenames_state.json
+
+# Browser profiles and drivers
+selenium_*_profile*/
+*_browser_profile*/
+*_edge_attach*/
+msedgedriver*/
+chromedriver*/
+geckodriver*/
+*.zip
+
+# Logs and temporary files
+*.log
+ERR.txt
+*.tmp
+*.bak
+*.swp
+.DS_Store
+Thumbs.db
